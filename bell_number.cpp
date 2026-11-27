@@ -1,3 +1,8 @@
+/*
+Assignment for Discrete Structures 1. We had to completely design and code a program that would display a certain Bell Number.
+I only used AI to figure out how to convert my data type to 64 bits from 32. Everything else is completely original.
+*/
+
 #include <iostream>
 using namespace std;
 
