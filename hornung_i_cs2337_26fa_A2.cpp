@@ -1,5 +1,7 @@
-// Isabella Hornung
-// 1154416
+/* 
+Assignment completed for Programming Principles 2. We were told what the output needed to be and had to figure out
+the correct method and code to put it together.
+*/
 
 #include <iostream>
 #include <iomanip>
